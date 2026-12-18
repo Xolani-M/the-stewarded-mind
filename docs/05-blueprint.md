@@ -2,6 +2,14 @@
 
 [Home](../README.md) · [Trial](06-mvp.md)
 
+## Discovery inputs
+
+Start with [the opportunity](09-opportunity.md). Track each consequential claim by source locator, version, date, business scope, evidence status, decision owner and effective date if known. Link it to affected examples and screens. A source can be authentic and its policy superseded. Record a proposal separately from its acceptance.
+
+Keep client requests, dependencies, industry suggestions and exclusions distinct. Give demo scenarios a coverage status and the revision shown. A BA can take the differences to the client without regenerating every artefact.
+
+## Supplier engineering example
+
 A concise model for discussion before implementation. All rules below are synthetic examples pending acceptance. Use a stable internal identifier for each concept so a display-label change cannot silently become a destructive schema change.
 
 | Concept | Supplier example |

@@ -14,9 +14,11 @@ The working hypothesis is to earn through client delivery, customisation and ong
 
 ## First useful outcome
 
+A BA can start without documents, tailor questions to the opportunity, and shortlist evidence. The client can challenge a proposed journey, distinguish simulations from working behaviour and confirm the revised scope.
+
 An engineer receives a brief, discovers the consequential unknowns, produces a reviewable application, demonstrates its behaviour to a user and changes a rule without losing records or bespoke work. The application must still start and serve its users with the builder disconnected.
 
-The pilot covers a supplier workflow. An unrelated vehicle allocation feature tests whether reuse transfers. A synthetic trial can establish engineering behaviour. Only actual customer evidence can establish willingness to pay.
+The proposed discovery pilot starts before a client meeting and revises a logistics demo plan after feedback. The later engineering trial covers a supplier workflow. An unrelated vehicle allocation feature tests whether reuse transfers. A synthetic trial can establish engineering behaviour. Only actual customer evidence can establish willingness to pay.
 
 ## Boundaries
 

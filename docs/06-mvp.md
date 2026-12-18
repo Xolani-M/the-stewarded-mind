@@ -1,6 +1,14 @@
-# 06 · First delivery experiment
+# 06 · Discovery and delivery experiments
 
 [Home](../README.md) · [Verification](07-verification.md)
+
+## First trial · Before the client meeting
+
+Can a BA collect better information with less client effort? Use the [facilitator guide](discovery-trial/03-facilitator.md) separately from the analyst. Give the analyst only the [opportunity](discovery-trial/00-opportunity.md) first. Save the tailored questions and evidence requests before releasing the [source packet](discovery-trial/01-intake.md). Save the demonstration plan before releasing [feedback](discovery-trial/02-client-feedback.md).
+
+The proposed output is a one-page meeting pack, a source-linked proposed model, a timed demo plan with coverage labels and a revision after feedback. This desk exercise does not demonstrate working application generation.
+
+## Subsequent engineering comparison
 
 **Question** — How much effort does generation save beyond the same engineer using AI, a good template and shared components?
 

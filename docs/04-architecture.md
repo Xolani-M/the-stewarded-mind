@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Application model](05-blueprint.md)
 
+## Before engineering
+
+Use one project record for the opportunity, sources, claims, decisions and demo coverage. Prepare, discover, demonstrate and revise are activities within the workspace. Use the manual trial to decide which repetitive steps deserve automation. No new service or framework is implied.
+
 ## Three boundaries
 
 1. **Engineering workspace.** A human and AI interpret the brief, retrieve relevant decisions and examine changes. Keep one client context at a time. AI may propose operations within the authorised task.

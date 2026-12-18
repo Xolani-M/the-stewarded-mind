@@ -4,6 +4,10 @@
 
 **No trial has run.** Define expected outcomes independently of generated code. Preserve failures and missing evidence. Do not turn this page into a new deployment gate.
 
+For discovery, compare the [pre-meeting pack](09-opportunity.md) with ordinary preparation under equivalent conditions. Record questions repeated, irrelevant requests, critical omissions, unsupported claims, minutes and response to change. Keep the evaluator key out of the analyst context. A client policy is open until resolved by its owner. A successful desk exercise provides no proof of implementation.
+
+## Engineering checks
+
 | Case | Required observation |
 | --- | --- |
 | Valid independent approval | Exactly one decision and matching history survive reload |

@@ -13,7 +13,13 @@
 | Recommendation | Generate standard structures and contracts. Preserve custom behaviour in ordinary code. | Expand only after observing repeated changes. |
 | Open | First real buyer, product requirements, transfer rights, supported hosting, actual plan limits and AI spend | Resolve before a commercial commitment. Account ownership does not establish capacity. |
 
-## Twelve research rounds
+## Discovery direction · TSM-002 draft
+
+The owner described knowing the industry and client request before the meeting, inconsistent client records and the need for persuasive pre-sales demonstrations. Use those facts to prepare targeted questions and document requests. Adapt to a narrow custom request even when the company operates across many functions.
+
+**Proposed sequencing.** Evaluate meeting preparation and client corrections before committing to generator development. The trial design, timeboxes and examples remain proposals. [Research and sources](TSM-002-research.md) cover the remaining discovery questions. No new broad survey is justified without material evidence.
+
+## Research rounds
 
 | Round | Discovery | Consequence |
 | --- | --- | --- |
@@ -29,5 +35,8 @@
 | 10 | AQUA uses four-file providers and scoped loading. Trixta models organisational behaviour. | Reuse patterns selectively. Keep client actions separate from confirmed business events. |
 | 11 | Stale reads, uncertain writes and long-running processes have different failure modes. | Key the reads, reconcile the writes, persist deadlines when needed. |
 | 12 | First-generation speed conceals downstream integration and rework. | Compare accepted outcomes across successive changes. |
+| 13 | Outdated records can conflict with practice or future policy. | Preserve evidence, policy authority and effective dates separately. |
+| 14 | A demonstration can precede a contract. | Tailor the story and disclose simulations and omissions. |
+| 15 | A first draft alone cannot prove discovery quality. | Test an unseen correction, compare effort and preserve valid prior decisions. |
 
 When superseding a decision, record date, reason, authority, affected behaviour and evidence. Earlier proposals for Vite, combined hosting and a separate deployment executor are outside the selected direction.
