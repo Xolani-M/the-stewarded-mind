@@ -16,7 +16,7 @@ We serve Jesus Christ as His witnesses in our work. We seek to love our neighbou
 
 We are designing a tool that helps a team understand what a company needs, show the client how a solution could work and build software that can change with the business.
 
-**Where we are today** · The first project documents have been published. This update is a proposal for review. The team has not yet run the trial or built the product.
+**Where we are today** · The first project documents have been published. The [first AI desk comparison](docs/TSM-003-results.md) is complete. The [equipment hire simulation](docs/cedar/03-counting-the-cost.md) followed. Testing with people and engineering work remain open.
 
 ## Where should I start?
 

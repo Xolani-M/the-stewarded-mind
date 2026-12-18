@@ -10,7 +10,7 @@ Nehemiah examines the damaged walls of Jerusalem before inviting others to rebui
 
 **Completed** · The owner reported publishing the initial documents under TSM-001 at revision 9dfa7dc.
 
-**Next for review** · TSM-002 covers meeting preparation. TSM-003 is a proposed exercise using fictional information. The later tasks are proposals. This plan gives no permission to build or deploy software.
+**Next for review** · The owner reported publishing TSM-002.1 at 8b57db3. [TSM-003](TSM-003-results.md) compared two AI responses in stages. Review the proposed BA checks before a human walkthrough. The later tasks are proposals. This plan gives no permission to build or deploy software.
 
 **How to read the names.** The themes are reminders for the people doing the work. In Ephesians 2, Christ is the cornerstone of God’s household. That image invites us to examine what we build our work on. In John 15, bearing fruit comes from remaining in Christ. Commercial results cannot measure a person’s faithfulness.
 

@@ -1,6 +1,6 @@
 # 06 · What we will try first
 
-First we will test whether we can prepare a relevant client meeting and revise a demonstration when new information arrives. Later we will measure whether our tools save time building software. Neither trial has run.
+We compared two AI approaches to preparing a client meeting and revising a demo plan. [Read the first results](TSM-003-results.md). Testing with people and measuring software delivery savings remain open.
 
 **The Mustard Seed** · [Matthew 13:31–32](https://ebible.org/eng-web/MAT13.htm)
 

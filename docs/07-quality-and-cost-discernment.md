@@ -8,7 +8,7 @@ Paul calls the church to exercise discernment when hearing prophecies. By analog
 
 [Home](../README.md) · [Tickets](08-work-plan-the-work-before-us.md)
 
-**No trial has run.** Define expected outcomes independently of generated code. Preserve failures and missing evidence. Do not turn this page into a new deployment gate.
+**The [AI desk exercise](TSM-003-results.md) has run once per method. Human and software comparisons remain open.** Define expected outcomes independently of generated code. Preserve failures and missing evidence. Do not turn this page into a new deployment gate.
 
 For discovery, compare the [pre-meeting pack](09-first-meeting-listening-heart.md) with ordinary preparation under equivalent conditions. Record questions repeated, irrelevant requests, critical omissions, unsupported claims, minutes and response to change. Keep the evaluator key out of the analyst context. A client policy is open until resolved by its owner. A successful desk exercise provides no proof of implementation.
 

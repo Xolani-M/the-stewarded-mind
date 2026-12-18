@@ -50,6 +50,13 @@ Prioritise answers affecting safety, authority, scope, cost or the buying decisi
 
 Ask for the smallest useful sample of a normal transaction, an exception and the report used to make a decision. For a policy, ask who owns it, where it applies and what replaced it. If documents are absent, use a short walkthrough or a fabricated example. Avoid credentials, production exports, unnecessary personal data and unrelated documentation.
 
+## Check what the numbers mean
+
+[TSM-003](TSM-003-results.md) suggests two prompts for cases involving quantities, money or reports. Use them when relevant.
+
+- Can we account for the entire transaction? Separate confirmed totals, reported exceptions and missing information.
+- Which report changes, who reads it, and what must count only once if the same message arrives twice?
+
 ## Return one brief
 
 Record the objective, requested scope, dependencies, recommendations and exclusions. Link each consequential claim to a source and separate observed practice from desired behaviour. Show the central journey, one exception, what will be simulated and who owns open questions. Capture precise client wording when it matters. On receiving corrections, update only affected decisions, views and tests. Approval to explore a demo conveys no production authority.
