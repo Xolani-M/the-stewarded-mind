@@ -1,4 +1,7 @@
-# First meeting | Cedar Run Logistics
+# Prepare for the Cedar Run meeting
+
+**A Listening Heart** · [James 1:19](https://ebible.org/eng-web/JAS01.htm) · Listen carefully before suggesting an answer. Start with this page alone.
+
 
 **Synthetic exercise. Give the analyst only this page in a fresh session.**
 

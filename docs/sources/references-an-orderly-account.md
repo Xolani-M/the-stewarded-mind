@@ -1,6 +1,9 @@
-# Evidence index
+# Research sources and their limits
 
-[Home](../../README.md) · [Decision register](../03-decisions.md)
+**An Orderly Account** · [Luke 1:1–4](https://ebible.org/eng-web/LUK01.htm) · Make the evidence easy to follow. Use these sources to check our earlier research.
+
+
+[Home](../../README.md) · [Decision register](../03-decisions-wise-counsel.md)
 
 Selected references from the twelve research rounds through 18 December 2026. This is a synthesis. Vendor descriptions establish documented features. Preprints give hypotheses to test locally. Neither demonstrates results for our startup.
 

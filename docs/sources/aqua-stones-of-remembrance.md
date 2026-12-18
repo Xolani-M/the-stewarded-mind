@@ -1,6 +1,9 @@
-# AQUA inspection notes
+# What we learned from the AQUA application
 
-[Decisions](../03-decisions.md) · [Source revision](https://github.com/aqua-lifestyle/aqua-lifestyle/tree/8412397615baa9b4f85b64460db47c333c695dcf)
+**Stones of Remembrance** · [Joshua 4:6–7](https://ebible.org/eng-web/JOS04.htm) · Remember what earlier work taught us. Developers can use these examples when deciding how screens should behave.
+
+
+[Decisions](../03-decisions-wise-counsel.md) · [Source revision](https://github.com/aqua-lifestyle/aqua-lifestyle/tree/8412397615baa9b4f85b64460db47c333c695dcf)
 
 Read-only inspection recorded during round 10. The revision may now require access. No source is vendored. No current runtime or complete repository audit is claimed.
 

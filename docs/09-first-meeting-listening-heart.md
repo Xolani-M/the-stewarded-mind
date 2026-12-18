@@ -1,8 +1,14 @@
-# 09 · Preparing the first meeting
+# 09 · How to prepare for the first client meeting
 
-[Home](../README.md) · [Decision record](03-decisions.md) · [Research](TSM-002-research.md)
+Start with the client’s request. Ask about one ordinary case and one that went wrong. Request only the records that would change what we recommend or demonstrate.
 
-**BA outcome** — Arrive with a short interview plan and evidence requests tailored to the buyer's decision. Leave with enough information for the next useful step. The business analyst (BA) owns the conversation.
+**A Listening Heart** · [1 Kings 3:7–12](https://ebible.org/eng-web/1KI03.htm)
+
+Solomon asks God for an understanding heart so he can judge wisely. Ask the client to walk through an ordinary day and an exception. Listen for the decision they have to make.
+
+[Home](../README.md) · [Decision record](03-decisions-wise-counsel.md) · [Research](TSM-002-research-the-bereans.md)
+
+**Goal for the business analyst (BA)** — Arrive with a short interview plan and evidence requests tailored to the buyer's decision. Leave with enough information for the next useful step. The business analyst (BA) owns the conversation.
 
 ## Start with what is known
 
@@ -18,6 +24,12 @@ Capture the client's name or alias, industry and operating model if known, their
 | Integration | Which system owns the record, and who resolves a mismatch? | Redacted input and expected output |
 | Automation | Which step can disappear, and which decision must stay with a person? | Ordinary case and exception |
 | Tender or urgent demo | Which requirements determine the buyer's decision? | Evaluation criteria, deadline and required audience |
+
+> He who answers before he hears, that is folly and shame to him.
+>
+> — [Proverbs 18:13](https://ebible.org/eng-web/PRO18.htm), World English Bible Classic
+
+**At the meeting** · [James 1:19](https://ebible.org/eng-web/JAS01.htm) encourages careful listening and restraint in speaking. Begin with “Can you show me the last time this happened?” Give the client room to finish before proposing a solution.
 
 ## Suggested short agenda
 

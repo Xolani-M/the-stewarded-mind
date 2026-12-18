@@ -1,6 +1,12 @@
-# 04 · Provisional architecture
+# 04 · How the software fits together
 
-[Home](../README.md) · [Application model](05-blueprint.md)
+The team uses a private workspace to design software. A separate space lets us build and test it safely. The finished application should keep working for the client even when our design tools are offline.
+
+**The Wise Builder** · [Matthew 7:24–27](https://ebible.org/eng-web/MAT07.htm)
+
+Jesus compares hearing and obeying his teaching to building on rock. By analogy, put our stated commitments into practice. If we promise privacy, test what a person from another company can actually see.
+
+[Home](../README.md) · [Application model](05-business-model-pattern.md)
 
 ## Before engineering
 
@@ -28,7 +34,9 @@ Keep related changes together by business feature. Isolate complex domain logic 
 | Shared components | Version and upgrade applications explicitly |
 | Database migrations | Preserve applied history. Review renames, backfills, constraints and old-client compatibility |
 
-Use appropriate frontend state patterns from [AQUA](sources/aqua.md). Choose accessible controls, consistent spacing, responsive layouts and specific loading, empty, error and recovery states. Where a workflow needs human approval next week, persist state and deadlines. A browser session or sleeping host cannot guarantee delivery.
+Use appropriate frontend state patterns from [AQUA](sources/aqua-stones-of-remembrance.md). Choose accessible controls, consistent spacing, responsive layouts and specific loading, empty, error and recovery states. Where a workflow needs human approval next week, persist state and deadlines. A browser session or sleeping host cannot guarantee delivery.
+
+**Care before a release** · [Proverbs 22:3](https://ebible.org/eng-web/PRO22.htm) commends recognising danger and taking shelter. Before a change could remove a client’s records, check that we can restore them. Record the result of the recovery test.
 
 ## Environments
 

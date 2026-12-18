@@ -1,10 +1,16 @@
-# 07 · Verification and economics
+# 07 · How we check quality and cost
 
-[Home](../README.md) · [Tickets](08-roadmap.md)
+A convincing screen is only one part of a working system. We check that the right person can complete the task, the result is saved, and the time and cost are worth it.
+
+**Test All Things** · [1 Thessalonians 5:19–22](https://ebible.org/eng-web/1TH05.htm)
+
+Paul calls the church to exercise discernment when hearing prophecies. By analogy, check a promising result against a case that could prove us wrong. Keep a record of failures too.
+
+[Home](../README.md) · [Tickets](08-work-plan-the-work-before-us.md)
 
 **No trial has run.** Define expected outcomes independently of generated code. Preserve failures and missing evidence. Do not turn this page into a new deployment gate.
 
-For discovery, compare the [pre-meeting pack](09-opportunity.md) with ordinary preparation under equivalent conditions. Record questions repeated, irrelevant requests, critical omissions, unsupported claims, minutes and response to change. Keep the evaluator key out of the analyst context. A client policy is open until resolved by its owner. A successful desk exercise provides no proof of implementation.
+For discovery, compare the [pre-meeting pack](09-first-meeting-listening-heart.md) with ordinary preparation under equivalent conditions. Record questions repeated, irrelevant requests, critical omissions, unsupported claims, minutes and response to change. Keep the evaluator key out of the analyst context. A client policy is open until resolved by its owner. A successful desk exercise provides no proof of implementation.
 
 ## Engineering checks
 
@@ -22,6 +28,12 @@ For discovery, compare the [pre-meeting pack](09-opportunity.md) with ordinary p
 | User trial | Representative users can complete the journey without coaching, including correction of an error |
 
 Use unit tests for rules, disposable PostgreSQL integration tests for persistence and concurrency, direct API checks for authorisation, and Playwright for complete browser journeys. Verify stored results separately. A mocked response cannot prove database behaviour. Evaluate keyboard access, mobile layouts, clear feedback and WCAG 2.2 AA criteria relevant to the interaction.
+
+> Test all things, and hold firmly that which is good.
+>
+> — 1 Thessalonians 5:21, World English Bible Classic
+
+**Honest measurement** · [Proverbs 11:1](https://ebible.org/eng-web/PRO11.htm) condemns dishonest scales. We apply the same standard of fairness to our comparisons. Include rework, failed attempts and review time for every approach.
 
 ## Comparison
 

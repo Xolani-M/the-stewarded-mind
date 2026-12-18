@@ -1,4 +1,7 @@
-# The Stewarded Mind | Discovery to demonstration
+# Why we recommend testing discovery before building software
+
+**The Bereans** · [Acts 17:11](https://ebible.org/eng-web/ACT17.htm) · Examine the reasons behind a recommendation before adopting it. This research is for the review team. Keep it separate from the analyst during the trial.
+
 
 **TSM-002 decision brief · 18 December 2026 · Proposal for owner review**
 
@@ -62,6 +65,8 @@ Identify the operating model before proposing a module list. [Dynamics transport
 
 For each relevant capability, ask whether it is operated internally, outsourced, handled by an existing system, missing, or irrelevant. Mark the business reason, source and recommendation. Before presenting industry obligations as binding, validate jurisdiction, activity and applicability. Never manufacture a company fact from a reference system.
 
+**Truthfulness in a sales meeting** · [Ephesians 4:25](https://ebible.org/eng-web/EPH04.htm) calls Christians to put away falsehood. If the vehicle markers on a map are simulated, say so before showing the map. Ask the buyer what they understood to be live.
+
 ## 5 · Demonstration scope under a deadline
 
 Set aside time for rehearsal and recovery first. Rank the remaining scenarios by buyer decision, risk of misunderstanding, evidence and achievable effort. Include a requested must-see when feasible. When it does not fit, disclose the gap and offer a labelled simulation or a narrower meeting objective. Review totals against the agreed list, including omissions.
@@ -92,4 +97,4 @@ Total cost per qualified opportunity = BA, engineering and review time at intern
 
 **Defer** a general generator, large studio, hosted integrations, multi-agent system and industry database until measured repetition warrants them. If the simple worksheet performs equally well, keep it. Stop any claim that a sales prototype is deployable without production evidence.
 
-**Later refinement.** The [meeting preparation guide](09-opportunity.md) adds a step before the source packet. Use the sequence in [the trial](06-mvp.md). The earlier TSM-001 history and original owner brief remain intact.
+**Later refinement.** The [meeting preparation guide](09-first-meeting-listening-heart.md) adds a step before the source packet. Use the sequence in [the trial](06-first-trials-mustard-seed.md). The earlier TSM-001 history and original owner brief remain intact.

@@ -1,4 +1,7 @@
-# Release only after the first response
+# Update the plan after client feedback
+
+**Return and Visit** · [Acts 15:36](https://ebible.org/eng-web/ACT15.htm) · Follow up and find out what has changed. Give this page to the analyst only after they save the first demo plan.
+
 
 **Synthetic meeting note · 18 December 2026**
 

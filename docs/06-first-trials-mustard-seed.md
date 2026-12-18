@@ -1,10 +1,16 @@
-# 06 · Discovery and delivery experiments
+# 06 · What we will try first
 
-[Home](../README.md) · [Verification](07-verification.md)
+First we will test whether we can prepare a relevant client meeting and revise a demonstration when new information arrives. Later we will measure whether our tools save time building software. Neither trial has run.
+
+**The Mustard Seed** · [Matthew 13:31–32](https://ebible.org/eng-web/MAT13.htm)
+
+Jesus uses a tiny mustard seed to describe the kingdom of heaven. The image encourages us to value small beginnings. We will earn the case for expansion by showing how one useful trial helps people.
+
+[Home](../README.md) · [Verification](07-quality-and-cost-discernment.md)
 
 ## First trial · Before the client meeting
 
-Can a BA collect better information with less client effort? Use the [facilitator guide](discovery-trial/03-facilitator.md) separately from the analyst. Give the analyst only the [opportunity](discovery-trial/00-opportunity.md) first. Save the tailored questions and evidence requests before releasing the [source packet](discovery-trial/01-intake.md). Save the demonstration plan before releasing [feedback](discovery-trial/02-client-feedback.md).
+Can a BA collect better information with less client effort? Use the [facilitator guide](discovery-trial/03-facilitator-test-all-things.md) separately from the analyst. Give the analyst only the [opportunity](discovery-trial/00-opportunity-a-listening-heart.md) first. Save the tailored questions and evidence requests before releasing the [source packet](discovery-trial/01-intake-hear-before-answering.md). Save the demonstration plan before releasing [feedback](discovery-trial/02-client-feedback-return-and-visit.md).
 
 The proposed output is a one-page meeting pack, a source-linked proposed model, a timed demo plan with coverage labels and a revision after feedback. This desk exercise does not demonstrate working application generation.
 
@@ -14,7 +20,7 @@ The proposed output is a one-page meeting pack, a source-linked proposed model, 
 
 ## First journey
 
-A requester registers a fictional supplier. A separate authorised approver finds the request, reviews it, records a decision and sees a persisted outcome after reopening the application. A person outside the department cannot decide it through either the screen or API. Use the [proposed business examples](05-blueprint.md).
+A requester registers a fictional supplier. A separate authorised approver finds the request, reviews it, records a decision and sees a persisted outcome after reopening the application. A person outside the department cannot decide it through either the screen or API. Use the [proposed business examples](05-business-model-pattern.md).
 
 Include a polished responsive list, clear detail screen, accessible form, C# business operation, PostgreSQL persistence, history and independent checks. Exclude real bank details, payments, infrastructure provisioning and a visual designer.
 

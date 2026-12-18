@@ -1,10 +1,16 @@
-# 05 · Application blueprint draft
+# 05 · How we describe a business process
 
-[Home](../README.md) · [Trial](06-mvp.md)
+We describe who does the work, what they do, which rules apply and how to tell whether it worked. For example, a supplier may be registered while still waiting for permission to receive orders.
+
+**The Pattern** · [Exodus 25:31–40](https://ebible.org/eng-web/EXO25.htm)
+
+God instructs Moses to follow the pattern shown for the tabernacle furnishings. The pattern is an analogy for careful work. Show the client our understanding of a rule and let them correct it before we build.
+
+[Home](../README.md) · [Trial](06-first-trials-mustard-seed.md)
 
 ## Discovery inputs
 
-Start with [the opportunity](09-opportunity.md). Track each consequential claim by source locator, version, date, business scope, evidence status, decision owner and effective date if known. Link it to affected examples and screens. A source can be authentic and its policy superseded. Record a proposal separately from its acceptance.
+Start with [the opportunity](09-first-meeting-listening-heart.md). Track each consequential claim by source locator, version, date, business scope, evidence status, decision owner and effective date if known. Link it to affected examples and screens. A source can be authentic and its policy superseded. Record a proposal separately from its acceptance.
 
 Keep client requests, dependencies, industry suggestions and exclusions distinct. Give demo scenarios a coverage status and the revision shown. A BA can take the differences to the client without regenerating every artefact.
 

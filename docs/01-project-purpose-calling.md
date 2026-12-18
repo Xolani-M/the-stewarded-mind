@@ -1,6 +1,12 @@
-# 01 · Project charter
+# 01 · Why we are building this
 
-[Home](../README.md) · [Decisions](03-decisions.md)
+We want to help companies solve real problems and keep their software useful as their needs change. This page explains who benefits, how the business could earn money and which costs we intend to avoid.
+
+**The Calling** · [Colossians 3:23–24](https://ebible.org/eng-web/COL03.htm)
+
+Paul calls those serving under earthly masters to work wholeheartedly for the Lord. Before we quote a project, ask the person who will use the software what would make their day easier.
+
+[Home](../README.md) · [Decisions](03-decisions-wise-counsel.md)
 
 ## Purpose
 
@@ -19,6 +25,8 @@ A BA can start without documents, tailor questions to the opportunity, and short
 An engineer receives a brief, discovers the consequential unknowns, produces a reviewable application, demonstrates its behaviour to a user and changes a rule without losing records or bespoke work. The application must still start and serve its users with the builder disconnected.
 
 The proposed discovery pilot starts before a client meeting and revises a logistics demo plan after feedback. The later engineering trial covers a supplier workflow. An unrelated vehicle allocation feature tests whether reuse transfers. A synthetic trial can establish engineering behaviour. Only actual customer evidence can establish willingness to pay.
+
+**Before making a commitment** · In [Luke 14:25–33](https://ebible.org/eng-web/LUK14.htm), Jesus uses a builder counting the cost to teach about discipleship. By analogy, before promising a delivery date, include testing, support and maintenance in our estimate.
 
 ## Boundaries
 

@@ -1,10 +1,13 @@
-# Facilitator sheet | Keep separate from the analyst
+# Instructions and answer key for the person running the trial
+
+**Test All Things** · [1 Thessalonians 5:21](https://ebible.org/eng-web/1TH05.htm) · Check the result against the evidence. Keep this guide separate from the analyst.
+
 
 This is an authored answer key for a desk exercise. It has not been validated by independent users. Never give the analyst the key or the research brief before round one. Use a separate workspace or a fresh conversation without this project history. Passing a familiar example is weak evidence of generalisation.
 
 ## Run the comparison
 
-- Start with 00-opportunity.md alone. Allow a proposed ten minutes of preparation per method. Freeze the result. Then release 01-intake.md. Allow 45 minutes for preparation and 15 for revision. These are proposed timeboxes for paper outputs, not build estimates. Freeze the first response before releasing feedback.
+- Start with 00-opportunity-a-listening-heart.md alone. Allow a proposed ten minutes of preparation per method. Freeze the result. Then release 01-intake-hear-before-answering.md. Allow 45 minutes for preparation and 15 for revision. These are proposed timeboxes for paper outputs, not build estimates. Freeze the first response before releasing feedback.
 - Compare the normal AI-assisted BA process against the same tool with a compact worksheet of source, claim, decision, scenario and demo status. Keep evidence and time budgets equivalent. Give both the same feedback. Use separate sessions. For a second exercise swap the order or analyst and use unseen records.
 - Score the reasoning and time independently. Collect disagreements before revealing the key. Record incomplete items. Do not retroactively award an initial discovery after feedback supplied the answer.
 

@@ -1,4 +1,7 @@
-# BA intake | Cedar Run Logistics
+# Review the client records after preparing the first questions
+
+**Hear Before Answering** · [Proverbs 18:13](https://ebible.org/eng-web/PRO18.htm) · Check the evidence before drawing conclusions. This is the second handout for the business analyst (BA).
+
 
 **Fictional training exercise.** All facts and records are synthetic. Use this file with your earlier opportunity brief for the evidence review. No live systems or outbound messages. The proposed meeting lasts 15 minutes. Assume 45 minutes of desk preparation for a demonstration plan. No coding.
 
